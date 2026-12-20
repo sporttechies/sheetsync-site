@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SheetSync - M-Pesa transaction recording, automated</title>
+    <meta
+      name="description"
+      content="SheetSync automatically records the M-Pesa payments you receive into your own Google Sheet."
+    />
+    <link rel="icon" href="hand.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        ><img src="hand.png" alt="" height="26" /> SheetSync</a
+      >
+      <nav>
+        <a href="#how">How it works</a><a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>M-Pesa transaction recording, automated.</h1>
+          <p>
+            SheetSync is an Android app that turns the M-Pesa payments you
+            receive into neat rows in your own Google Sheet, with no copying and
+            pasting.
+          </p>
+        </div>
+      </section>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Automatic</h3>
+          <p>
+            When an M-Pesa "you have received" message arrives, SheetSync reads
+            it and records the transaction for you.
+          </p>
+        </div>
+        <div class="card">
+          <h3>In your own Google Sheet</h3>
+          <p>
+            Each user connects their own Google account. SheetSync creates a
+            spreadsheet in your Google Drive, and only you own it.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Reliable</h3>
+          <p>
+            No internet? Messages wait on your phone and sync when you are back
+            online. Duplicates are never recorded twice.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Reports on demand</h3>
+          <p>
+            Download your transactions as a PDF or Excel file for any period.
+          </p>
+        </div>
+      </div>
+
+      <h2 id="how">How it works</h2>
+      <ol class="steps">
+        <li>You receive an M-Pesa payment message on your Android phone.</li>
+        <li>
+          SheetSync picks out the transaction code, date, time, amount, and the
+          sender's name and number.
+        </li>
+        <li>
+          The details are sent securely to the SheetSync server, which checks
+          them and blocks duplicates.
+        </li>
+        <li>The transaction is added as a new row in your Google Sheet.</li>
+      </ol>
+
+      <h2>What SheetSync reads</h2>
+      <p class="note">
+        SheetSync only looks at incoming messages from M-Pesa that say you
+        received money. Your other messages are ignored: they are not stored and
+        not sent anywhere. SheetSync never sends or deletes messages, and it can
+        only access the spreadsheet it creates for you in Google Drive.
+      </p>
+      <p>
+        Read the full details in our <a href="privacy.html">Privacy Policy</a>.
+      </p>
+    </main>
+    <footer>
+      <div>from</div>
+      <img src="undo_logo.png" alt="UNDO" height="16" />
+      <div>
+        &copy; 2026 UNDO. SheetSync is not affiliated with Safaricom or Google.
+      </div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="mailto:info@sporttechies.com">info@sporttechies.com</a>
+      </div>
+    </footer>
+  </body>
+</html>
